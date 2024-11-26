@@ -1,11 +1,11 @@
 import React from 'react'
 
-const page = () => {
+const Signin = () => {
   return (
     <div>
-       jj
+       signin
     </div>
   )
 }
 
-export default page
+export default Signin
